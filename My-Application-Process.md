@@ -4,7 +4,7 @@
 
 In college, I was the chairman of Student Union. In my tenure, I organised many activities with my teammates, such as the Freshmen Welcome Party and the College Singer Contest. This experience improves my leadership and team collaboration ability. 
 
-Arcadian's project and risk management ability may be improved, because I can share the idea of risk management and risk management techniques to global shapers. My risk management research helps me get the Master degree of Engineering Project Management at the University of Manchester. I deeply understand how to apply some advanced risk management techniques, such as Monte Carlo Simulation to a project. This is what I can contribute. 
+Arcadian's project and risk management ability may be improved because I can share the idea of risk management and risk management techniques to global shapers. My risk management research helps me get the Master degree of Engineering Project Management at the University of Manchester. I deeply understand how to apply some advanced risk management techniques, such as Monte Carlo Simulation to a project. This is what I can contribute. 
 
 
 
